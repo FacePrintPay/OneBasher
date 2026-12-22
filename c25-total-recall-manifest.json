@@ -1,0 +1,20 @@
+{
+  "repo": "FacePrintPay/OneBasher",
+  "stack": [
+    ".html(6)",
+    ".json(4)",
+    ".yml(4)",
+    ".md(3)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/OneBasher` \u2022 License: `Apache-2.0",
+  "file_count": 30,
+  "gh_pages_url": "https://faceprintpay.github.io/OneBasher/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/OneBasher/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/OneBasher/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/OneBasher/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/OneBasher/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/OneBasher/README.md"
+  ],
+  "synced_at": "2026-12-21T21:24:49.483188"
+}
